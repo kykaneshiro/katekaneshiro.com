@@ -302,3 +302,4 @@ h1, h2, h3 { letter-spacing: -0.01em; }
   .cform .send, .cform .hint { grid-column: 1; }
   .club-card .actions { padding-right: 0; }
 }
+.overview-item .pics.one img { aspect-ratio: auto; }
