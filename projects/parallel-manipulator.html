@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Parallel Manipulator | Kate Kaneshiro</title>
+<meta name="description" content="Kate Kaneshiro, Mechanical Engineering student at the University of Hawaiʻi at Mānoa. Projects, experience, and extracurriculars.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="inner">
+    <a class="brand" href="../index.html">Kate's Portfolio</a>
+    <nav class="nav"><a href="../index.html">Home</a><a href="../projects.html" class="active">Projects</a><a href="../experience.html">Experience</a><a href="../extracurriculars.html">Extracurriculars</a><a href="../contact.html">Contact</a><a class="icon" href="https://www.linkedin.com/in/kate-kaneshiro/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg></a></nav>
+  </div>
+</header>
+<main>
+<section class="page-hero"><div class="wrap">
+  <div class="hero-img"><img src="../images/pm-hero.jpg" alt=""></div>
+  <div class="hero-card"><h1>Parallel Manipulator</h1><p>Designed and built a 2-DOF RRS (Revolute-Revolute-Spherical) parallel manipulator controlled by a magnetometer instead of a traditional joystick. A flexible magnet acts as the input, deforming it changes the surrounding magnetic field, which an Adafruit MLX90393 sensor picks up and converts into PWM signals to drive three servos spaced 120° apart.</p>
+<div class="links-row"><a class="btn" href="../files/parallel-manipulator-final-report.pdf" target="_blank">Final Report</a><a class="btn outline" href="../files/parallel-manipulator-presentation.pdf" target="_blank">Presentation</a></div></div>
+</div></section>
+<section class="section"><div class="wrap"><h2>Design Overview</h2><div class="overview"><div class="overview-item"><div><div class="num">01</div><h3>Electrical</h3><p>Central to the system is an Arduino Nano interfacing with a busbar to route signals between the MLX90393 magnetometer and three 45 kg servo actuators. The servos connect to the Arduino through PWM signal lines for independent actuation of each arm.</p></div><div class="pics"><img src="../images/pm-electrical-1.jpg" alt="Electrical" loading="lazy"><img src="../images/pm-electrical-2.jpg" alt="Electrical" loading="lazy"></div></div><div class="overview-item"><div><div class="num">02</div><h3>Housing/Controller</h3><p>Houses the primary electronics in a compact 3D-printed enclosure. The controller consists of two pieces that fit together, where the bottom piece mounts the magnetometer and the top piece holds the flexible magnet, allowing its deformation to vary the magnetic field.</p></div><div class="pics"><img src="../images/pm-housing-1.png" alt="Housing/Controller" loading="lazy"><img src="../images/pm-housing-2.png" alt="Housing/Controller" loading="lazy"></div></div><div class="overview-item"><div><div class="num">03</div><h3>Servo Arm</h3><p>Each of the three arms is a RRS kinematic chain: a primary revolute joint connects to the servo horn and sets the driving angle, a secondary revolute joint allows planar pivoting for reach and clearance, and a spherical joint attaches to the end-effector plate.</p></div><div class="pics"><img src="../images/pm-arm-1.png" alt="Servo Arm" loading="lazy"><img src="../images/pm-arm-2.png" alt="Servo Arm" loading="lazy"></div></div><div class="overview-item"><div><div class="num">04</div><h3>End Effector Plate</h3><p>The top plate is connected to all three RRS arms. By precisely coordinating the input angles of each arm, the mechanism constrains the plate to the desired tip and tilt orientation which is determined by the user's movement of the flexible magnet.</p></div><div class="pics"><img src="../images/pm-plate-1.png" alt="End Effector Plate" loading="lazy"><img src="../images/pm-plate-2.png" alt="End Effector Plate" loading="lazy"></div></div></div></div></section>
+<section class="section alt"><div class="wrap"><h2>Design Process</h2><div class="two-col">
+  <div class="carousel"><div class="track"><figure><div class="media"><img src="../images/pm-proto-cad.png" alt="First Prototype CAD" loading="lazy"></div><figcaption>First Prototype CAD</figcaption></figure><figure><div class="media"><img src="../images/pm-proto-working.png" alt="First Working Prototype" loading="lazy"></div><figcaption>First Working Prototype</figcaption></figure><figure><div class="media"><img src="../images/pm-proto-circuit.jpg" alt="Circuit for First Prototype" loading="lazy"></div><figcaption>Circuit for First Prototype</figcaption></figure></div>
+<button class="ctrl prev" aria-label="Previous">‹</button><button class="ctrl next" aria-label="Next">›</button>
+<div class="count"></div></div>
+  <div><h3>First Design Prototype</h3><p>The initial CAD design modeled the manipulator as a Stewart-platform-style base with three servo-driven arms and a flat end-effector plate, with the motors and wiring left exposed on the base. Once built, this version had messy, exposed wiring, limited range of motion, and a magnetometer that was overly sensitive to noise and interference.</p></div>
+</div></div></section>
+<section class="section"><div class="wrap"><h2>Key Takeaways</h2><ul class="takeaways"><li>Managing electronics in a compact housing taught me a lot about wiring organization and planning for accessibility during assembly and debugging.</li><li>The magnetometer's sensitivity to EMI from nearby electronics was our biggest limitation. Next time I'd plan to add shielding or plan for better sensor placement.</li><li>Mapping magnetic field input to servo output isn't naturally linear. This taught me to budget time for characterizing the system's behavior, not just verifying that it works.</li><li>Working within a tight $50 budget forced more creative problem-solving, like relying on 3D printing and repurposing parts instead of buying new components.</li></ul>
+<p style="margin-top:32px"><a href="../projects.html">← Back to Projects</a></p></div></section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <span>© 2026 Kate Kaneshiro</span>
+    <span><a href="mailto:kate24@hawaii.edu">kate24@hawaii.edu</a> · <a href="https://www.linkedin.com/in/kate-kaneshiro/" target="_blank" rel="noopener">LinkedIn</a></span>
+  </div>
+</footer>
+<script>
+document.querySelectorAll('.carousel').forEach(function (c) {
+  var t = c.querySelector('.track'), n = t.children.length, cnt = c.querySelector('.count');
+  if (n < 2) { c.classList.add('single'); return; }
+  function idx() { return Math.round(t.scrollLeft / t.clientWidth); }
+  function upd() { if (cnt) cnt.textContent = (idx() + 1) + ' / ' + n; }
+  c.querySelector('.prev').onclick = function () { t.scrollTo({ left: ((idx() - 1 + n) % n) * t.clientWidth, behavior: 'smooth' }); };
+  c.querySelector('.next').onclick = function () { t.scrollTo({ left: ((idx() + 1) % n) * t.clientWidth, behavior: 'smooth' }); };
+  t.addEventListener('scroll', upd, { passive: true }); upd();
+});
+</script>
+</body>
+</html>
