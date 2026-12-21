@@ -303,3 +303,16 @@ h1, h2, h3 { letter-spacing: -0.01em; }
   .club-card .actions { padding-right: 0; }
 }
 .overview-item .pics.one img { aspect-ratio: auto; }
+
+/* v3: images are pre-fitted to their box shape, so boxes fill edge to edge */
+.page-hero .wrap { align-items: center; }
+.page-hero .hero-img { aspect-ratio: 4 / 3; }
+.carousel figure .media { aspect-ratio: 4 / 3; background: var(--sand); }
+.carousel figure img { object-fit: cover; }
+.carousel figure iframe { background: #000; }
+.club-card .carousel figure .media { aspect-ratio: 6 / 5; }
+.gallery img, .gallery img.contain { aspect-ratio: 4 / 3; object-fit: cover; background: none; }
+.overview-item { align-items: center; }
+.overview-item .pics img { aspect-ratio: 4 / 3; object-fit: cover; background: none; }
+.overview-item .pics.one img { aspect-ratio: 3 / 2; }
+.two-col { align-items: center; }
