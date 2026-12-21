@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reshaping Plastic Waste: PET-to-Filament Mechanism | Kate Kaneshiro</title>
+<meta name="description" content="Kate Kaneshiro, Mechanical Engineering student at the University of Hawaiʻi at Mānoa. Projects, research, experience, and extracurriculars.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%235f7f5f'/%3E%3Ctext x='32' y='43' font-size='30' text-anchor='middle' fill='white' font-family='sans-serif'%3EKK%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="inner">
+    <a class="brand" href="../index.html">Kate's Portfolio</a>
+    <nav class="nav"><a href="../index.html">Home</a><a href="../projects.html" class="active">Projects</a><a href="../experience.html">Experience</a><a href="../extracurriculars.html">Extracurriculars</a><a href="../contact.html">Contact</a><a class="icon" href="https://www.linkedin.com/in/kate-kaneshiro/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg></a></nav>
+  </div>
+</header>
+<main>
+<section class="page-hero"><div class="wrap">
+  <div class="hero-img"><img src="../images/proj-science-fair.jpg" alt=""></div>
+  <div class="hero-card"><p class="eyebrow">Science Fair · Oct 2023 – Apr 2024</p><h1>Reshaping Plastic Waste: PET-to-Filament Mechanism</h1><p>Designed a mechanism that turns single-use PET plastic bottles into 1.75 mm filament for 3D printing, built from the parts of a used Ender 3 printer. Kalani High School's engineering program uses about 8 kg of filament a year, and this project explored whether bottles from the school's recycling could supply some of it.</p></div>
+</div></section><section class="section" style="padding-bottom:0"><div class="wrap"><ul class="facts"><li><span class="k">Event</span><span class="v">Science and Engineering Fair (later presented at KCC SURF, Fall 2025)</span></li><li><span class="k">Timeline</span><span class="v">Oct 2023 – Apr 2024</span></li><li><span class="k">Budget</span><span class="v">$186.52 of a $200 limit</span></li><li><span class="k">Tools</span><span class="v">Onshape, 3D printing, Ender 3 parts</span></li></ul></div></section><section class="section"><div class="wrap"><h2 class="section-title">Design Requirements</h2><div class="prose"><ul>
+<li>Fit in a 12 × 12 in footprint and weigh less than 15 lb.</li>
+<li>Cost no more than $200 to build.</li>
+<li>Convert at least 75% of the bottle's mass into filament (a 100 g bottle should make at least 75 g of filament).</li>
+<li>Produce filament 1.75 ± 0.05 mm in diameter with a density matching PET filament (1.27 ± 0.1 g/mL) that prints on an Ender 3.</li>
+</ul>
+<p>Commercial machines like the Filabot cost thousands of dollars, so this design reuses the hot end, power supply, control board, stepper motors, and frame from a used Ender 3 printer bought for $150.</p></div></div></section><section class="section alt"><div class="wrap"><h2 class="section-title">Design</h2><div class="overview"><div class="overview-item"><div><div class="num">01</div><h3>Sketches</h3><p>The first sketch pulled a strip of bottle plastic horizontally through the hot end. To save space, the layout was flipped vertically so gravity helps pull the filament down onto a spool.</p></div><div class="pics one"><img src="../images/pet-sketch.jpg" alt="Sketches" loading="lazy"></div></div><div class="overview-item"><div><div class="num">02</div><h3>CAD</h3><p>The CAD model reuses the printer's power supply and aluminum extrusions as the frame, with 3D-printed mounts for the stepper motor, gears, bearing, and spool. A 1:5 gear ratio slows the motor so the filament isn't stretched as it's pulled.</p></div><div class="pics"><img src="../images/pet-cad-1.jpg" alt="CAD" loading="lazy"><img src="../images/pet-cad-2.jpg" alt="CAD" loading="lazy"></div></div><div class="overview-item"><div><div class="num">03</div><h3>Nozzle</h3><p>A standard 0.4 mm nozzle was drilled out to 1.75 mm so the heated PET strip is formed into filament of the right diameter. A spare nozzle kit allowed testing different sizes.</p></div><div class="pics"><img src="../images/pet-nozzles.jpg" alt="Nozzle" loading="lazy"><img src="../images/pet-filament-test.jpg" alt="Nozzle" loading="lazy"></div></div></div></div></section><section class="section"><div class="wrap"><h2 class="section-title">Build</h2><div class="two-col"><div class="carousel"><div class="track"><figure><div class="media"><img src="../images/pet-printer.jpg" alt="Used Ender 3 before disassembly" loading="lazy"></div><figcaption>Used Ender 3 before disassembly</figcaption></figure><figure><div class="media"><img src="../images/pet-disassembly.jpg" alt="Parts salvaged from the printer" loading="lazy"></div><figcaption>Parts salvaged from the printer</figcaption></figure><figure><div class="media"><img src="../images/pet-gear.jpg" alt="3D-printed drive gear on the stepper motor" loading="lazy"></div><figcaption>3D-printed drive gear on the stepper motor</figcaption></figure><figure><div class="media"><img src="../images/pet-assembly.jpg" alt="Assembled mechanism on its wooden base" loading="lazy"></div><figcaption>Assembled mechanism on its wooden base</figcaption></figure></div>
+<button class="ctrl prev" aria-label="Previous">‹</button><button class="ctrl next" aria-label="Next">›</button>
+<div class="count"></div></div>
+<div class="prose"><p>The printer was taken apart for its hot end, power supply, control board, interface, metal bars, and bearings. A 10-tooth drive gear was 3D printed and iterated until it fit the stepper motor shaft, and the power supply was raised on a wooden platform with the frame bars mounted on top.</p>
+<p>Testing focused on the variables that matter most: hot end temperature (keeping PET between its glass transition and crystallization temperatures), pull speed, and nozzle size, while tracking each bottle's mass, thickness, and cleaning method against the filament that came out.</p></div></div></div></section><section class="section alt"><div class="wrap"><h2 class="section-title">Key Takeaways</h2><ul class="takeaways"><li>Repurposing a used printer kept the build under budget and taught me how each part of a 3D printer actually works.</li><li>Material properties like PET's glass transition and crystallization temperatures directly set the operating window of the machine.</li><li>Planning tests around specific variables made it clear what to change between trials instead of guessing.</li><li>This was my first time taking a sustainability problem from an idea to a working physical mechanism on my own.</li></ul></div></section><section class="section"><div class="wrap"><a href="../projects.html">← Back to Projects</a></div></section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <span>© 2026 Kate Kaneshiro</span>
+    <span><a href="mailto:kate24@hawaii.edu">kate24@hawaii.edu</a> · <a href="https://www.linkedin.com/in/kate-kaneshiro/" target="_blank" rel="noopener">LinkedIn</a></span>
+  </div>
+</footer>
+<script>
+document.querySelectorAll('.carousel').forEach(function (c) {
+  var t = c.querySelector('.track'), n = t.children.length, cnt = c.querySelector('.count');
+  if (n < 2) { c.classList.add('single'); return; }
+  function idx() { return Math.round(t.scrollLeft / t.clientWidth); }
+  function upd() { if (cnt) cnt.textContent = (idx() + 1) + ' / ' + n; }
+  c.querySelector('.prev').onclick = function () { t.scrollTo({ left: ((idx() - 1 + n) % n) * t.clientWidth, behavior: 'smooth' }); };
+  c.querySelector('.next').onclick = function () { t.scrollTo({ left: ((idx() + 1) % n) * t.clientWidth, behavior: 'smooth' }); };
+  t.addEventListener('scroll', upd, { passive: true }); upd();
+});
+</script>
+
+</body>
+</html>
