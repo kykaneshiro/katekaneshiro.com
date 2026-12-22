@@ -353,3 +353,8 @@ h1, h2, h3 { letter-spacing: -0.01em; }
 .overview-item.wide { grid-template-columns: 1fr; gap: 18px; }
 .overview-item.wide > div:first-child p { max-width: 820px; }
 .overview-item.wide .pics img { background: #fff; }
+
+/* banner: text card fits its text and sits centered beside the image */
+.page-hero .wrap { align-items: center; }
+.page-hero .hero-img { aspect-ratio: 4 / 3; min-height: 0; }
+.page-hero .hero-card { align-self: center; height: auto; }
