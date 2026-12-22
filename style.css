@@ -377,3 +377,8 @@ h1, h2, h3 { letter-spacing: -0.01em; }
 .section .two-col .prose { max-width: 860px; justify-self: start; }
 .section .two-col .gallery { grid-template-columns: 1fr; }
 .section .two-col video { max-height: 560px; }
+
+/* sections with labeled drawings: one image per row, centered, same width */
+.overview-item .pics.stack { display: flex; flex-direction: column; align-items: center; gap: 18px; }
+.overview-item .pics.stack img, .overview-item .pics img.draw { width: 100%; max-width: 900px; height: auto; max-height: none; aspect-ratio: auto; object-fit: contain; padding: 12px; box-sizing: border-box; background: #fff; grid-column: 1 / -1; justify-self: center; }
+.overview-item .pics.stack img, .overview-item .pics img.draw { width: auto; max-width: min(900px, 100%); max-height: 620px; }
