@@ -358,3 +358,12 @@ h1, h2, h3 { letter-spacing: -0.01em; }
 .page-hero .wrap { align-items: center; }
 .page-hero .hero-img { aspect-ratio: 4 / 3; min-height: 0; }
 .page-hero .hero-card { align-self: center; height: auto; }
+
+/* every section: text on top, images full width and centered underneath */
+.overview-item, .overview-item.wide { grid-template-columns: 1fr; gap: 16px; align-items: start; }
+.overview-item > div:first-child p { max-width: 860px; }
+.overview-item .pics { grid-template-columns: repeat(2, 1fr); gap: 16px; }
+.overview-item .pics.one { display: flex; justify-content: center; }
+.overview-item .pics.one img { aspect-ratio: auto; width: auto; max-width: 100%; max-height: 560px; object-fit: contain; background: none; border-radius: var(--radius); }
+.overview-item .pics img { border-radius: var(--radius); background: #fff; }
+@media (max-width: 700px) { .overview-item .pics { grid-template-columns: 1fr; } }
