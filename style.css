@@ -343,3 +343,8 @@ h1, h2, h3 { letter-spacing: -0.01em; }
 .lb[hidden] { display: none; }
 .lb img { max-width: 100%; max-height: 92vh; object-fit: contain; border-radius: 8px; background: #fff; box-shadow: 0 20px 60px rgba(0,0,0,.4); }
 .lb-x { position: absolute; top: 14px; right: 20px; background: none; border: 0; color: #fff; font-size: 2.4rem; line-height: 1; cursor: pointer; }
+
+/* takeaways: one even row across the full width */
+.takeaways { grid-template-columns: repeat(var(--cols, 3), 1fr); gap: 20px; }
+.takeaways li { display: flex; align-items: center; }
+@media (max-width: 860px) { .takeaways { grid-template-columns: 1fr; } }
