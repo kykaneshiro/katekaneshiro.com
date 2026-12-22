@@ -237,7 +237,7 @@ h1, h2, h3 { letter-spacing: -0.01em; }
 
 /* Explore cards (home) */
 .explore { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 22px; }
-.xcard { position: relative; display: flex; flex-direction: column; min-height: 230px; padding: 30px 26px 24px; border-radius: 14px; text-decoration: none; color: var(--ink); background: #fff; border: 1px solid #e6dfd1; transition: transform .15s ease, box-shadow .15s ease; overflow: hidden; }
+.xcard { position: relative; display: flex; flex-direction: column; min-height: 0; padding: 24px 24px 20px; border-radius: 14px; text-decoration: none; color: var(--ink); background: #fff; border: 1px solid #e6dfd1; transition: transform .15s ease, box-shadow .15s ease; overflow: hidden; }
 .xcard::before { content: ""; position: absolute; top: 0; left: 0; right: 0; height: 6px; background: var(--green); }
 .xcard:nth-child(2) { background: #f8f2e6; } .xcard:nth-child(2)::before { background: var(--olive); }
 .xcard:nth-child(3) { background: #eef3ec; } .xcard:nth-child(3)::before { background: var(--forest); }
@@ -246,7 +246,7 @@ h1, h2, h3 { letter-spacing: -0.01em; }
 .xcard:hover { transform: translateY(-4px); box-shadow: 0 12px 28px rgba(0,0,0,.08); }
 .xcard h3 { font-size: 1.55rem; font-weight: 500; margin: 0 0 10px; line-height: 1.25; }
 .xcard p { margin: 0; color: var(--muted); font-size: 0.98rem; flex: 1; }
-.xcard .open { margin-top: 18px; color: var(--green-dark); font-weight: 600; }
+.xcard .open { margin-top: 14px; color: var(--green-dark); font-weight: 600; }
 
 /* Facts strip on project pages */
 .facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 16px; margin: 0; padding: 0; list-style: none; }
