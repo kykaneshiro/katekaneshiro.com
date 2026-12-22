@@ -174,7 +174,7 @@ a.card:hover { transform: translateY(-3px); box-shadow: 0 10px 28px rgba(0, 0, 0
 }
 .carousel .prev { left: 10px; }
 .carousel .next { right: 10px; }
-.carousel .count { text-align: right; font-size: 0.8rem; color: var(--muted); margin-top: 6px; }
+.carousel .count { text-align: right; font-size: 0.8rem; color: var(--muted); margin-top: 6px; padding: 0 14px; line-height: 1.4; }
 .carousel.single .ctrl, .carousel.single .count { display: none; }
 
 /* Volunteer grid */
