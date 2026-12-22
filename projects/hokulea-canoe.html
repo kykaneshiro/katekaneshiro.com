@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../style.css?v=9">
+<link rel="stylesheet" href="../style.css?v=11">
 </head>
 <body>
 <header class="site-header">
@@ -20,11 +20,11 @@
 </header>
 <main>
 <section class="page-hero"><div class="wrap">
-  <div class="hero-img"><img src="../images/fit/proj-woodshow-2023-4x3c.jpg" alt=""></div>
+  <div class="hero-img"><img src="../images/fit/proj-woodshow-2023-4x3c.jpg" data-full="../images/proj-woodshow-2023.jpg" alt=""></div>
   <div class="hero-card"><p class="eyebrow">I+I Student Challenge · Hawaiʻi Woodshow 2023</p><h1>Hōkūleʻa Canoe Model</h1><p>Carved a scale model of the Hōkūleʻa voyaging canoe from locally sourced Hawaiian woods with Stephanie Lee for the I+I (Innovation + Imagination) Student Challenge, hand-weaving both the sail and the cordage.</p></div>
 </div></section><section class="section" style="padding-bottom:0"><div class="wrap"><ul class="facts"><li><span class="k">Event</span><span class="v">I+I Student Challenge, Hawaiʻi Woodshow 2023</span></li><li><span class="k">Team</span><span class="v">Kate Kaneshiro and Stephanie Lee</span></li><li><span class="k">Materials</span><span class="v">Locally sourced Hawaiian woods</span></li><li><span class="k">Techniques</span><span class="v">Hand carving, weaving, lashing</span></li></ul></div></section><section class="section"><div class="wrap"><h2 class="section-title">About the Piece</h2><div class="two-col"><div class="prose"><p>Hōkūleʻa is a traditional Polynesian double-hulled voyaging canoe that sailed from Hawaiʻi to Tahiti in 1976 using only traditional wayfinding. The model recreates its two hulls, the deck connecting them, and its sail, all from local woods, with the sail and cordage woven by hand.</p>
 <p>The piece was displayed at the Hawaiʻi Woodshow as part of the I+I Student Challenge, which asks students to create work from locally grown Hawaiian woods.</p></div>
-<div><div class="gallery"><figure><img src="../images/fit/proj-woodshow-2023-4x3.jpg" alt="The finished canoe at the Hawaiʻi Woodshow" loading="lazy"><figcaption>The finished canoe at the Hawaiʻi Woodshow</figcaption></figure></div></div></div></div></section><section class="section alt"><div class="wrap"><h2 class="section-title">Key Takeaways</h2><ul class="takeaways"><li>Carving matching hulls by hand took careful measuring and a lot of patience.</li><li>Weaving the sail and lashing the cordage taught me traditional techniques I hadn't used before.</li><li>Working with local woods connected the project to Hawaiʻi's voyaging history.</li></ul></div></section><section class="section"><div class="wrap"><a href="../projects.html">← Back to Projects</a></div></section>
+<div><div class="gallery"><figure><img src="../images/fit/proj-woodshow-2023-4x3.jpg" data-full="../images/proj-woodshow-2023.jpg" alt="The finished canoe at the Hawaiʻi Woodshow" loading="lazy"><figcaption>The finished canoe at the Hawaiʻi Woodshow</figcaption></figure></div></div></div></div></section><section class="section alt"><div class="wrap"><h2 class="section-title">Key Takeaways</h2><ul class="takeaways"><li>Carving matching hulls by hand took careful measuring and a lot of patience.</li><li>Weaving the sail and lashing the cordage taught me traditional techniques I hadn't used before.</li><li>Working with local woods connected the project to Hawaiʻi's voyaging history.</li></ul></div></section><section class="section"><div class="wrap"><a href="../projects.html">← Back to Projects</a></div></section>
 </main>
 <footer class="site-footer">
   <div class="wrap">
@@ -33,6 +33,13 @@
   </div>
 </footer>
 
+<div class="lb" id="lb" hidden><button class="lb-x" aria-label="Close">×</button><img alt=""></div>
+<script>(function(){var lb=document.getElementById('lb'),im=lb.querySelector('img');
+function close(){lb.hidden=true;im.src='';document.body.style.overflow='';}
+document.addEventListener('click',function(e){var t=e.target;
+ if(t.tagName==='IMG'&&t.closest('.pics,.gallery,.carousel,.hero-img,.mini-img,.two-col')&&!t.closest('a')){lb.hidden=false;im.src=t.dataset.full||t.src;document.body.style.overflow='hidden';}
+ else if(!lb.hidden&&(t===lb||t.classList.contains('lb-x')))close();});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!lb.hidden)close();});})();</script>
 
 </body>
 </html>
