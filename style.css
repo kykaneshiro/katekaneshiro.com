@@ -98,6 +98,8 @@ main { min-height: 70vh; }
 .about { padding: 56px 0 72px; }
 .about h2, .section h2 { font-weight: 400; font-size: 2rem; color: var(--green-dark); margin: 0 0 16px; }
 .about p { max-width: 760px; font-size: 1.05rem; }
+.about .two-col p:first-child { margin-top: 0; }
+.about .two-col p:last-child { margin-bottom: 0; }
 
 /* Sections */
 .section { padding: 56px 0; }
